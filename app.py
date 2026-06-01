@@ -40,7 +40,7 @@ st.write("---")
 # Load Dataset & Train Base Model
 @st.cache_data
 def load_and_train():
-    csv_path = 'mj.version/heart.csv'
+    csv_path = 'heart.csv'
     if not os.path.exists(csv_path):
         st.error(f"🚨 Critical Error: '{csv_path}' not found!")
         return None, None, None
